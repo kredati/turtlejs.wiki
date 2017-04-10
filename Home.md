@@ -1,0 +1,12 @@
+### Welcome to the turtle.js wiki!
+(This wiki is incomplete, and very much still under construction.)
+
+## What is turtle.js?
+TurtleJS is deeply pedagogical [turtle graphics](https://en.wikipedia.org/wiki/Turtle_graphics), in JavaScript (JS), run in the console of modern browsers. It is built on top of, and ultimately designed to expose, [p5.js](https://p5js.org/).
+
+## Why is turtle.js?
+turtle.js is being developed by Scott Richmond at the University of Toronto as part of a humanistic coding curriculum, hopefully to be run in academic year 2018–19. Naturally, it's got two parts: JS and turtles. 
+
+It uses JS as a learning language for two main reasons: (1) it has near-zero barrier to entry, running in the console of most modern browsers (we recommend Google Chrome); and (2) JS is a highly useful because ubiquitous language with rich documentation, a large community, and lots of support to do cool things (in addition to p5, we here at turtle.js are excited for [planck.js](https://github.com/shakiba/planck.js)). JS brings two practical advantages, too: p5 is a wonderful, and powerful, resource for learning and hacking in an arts & humanities environment; and JS's functional and metaprogramming capabilities make implementing something like turtle.js far, far easier than it might otherwise be.
+
+It is turtle graphics because LOGO and its turtle graphics for two intertwined reasons. [Seymour Papert](https://en.wikipedia.org/wiki/Seymour_Papert)'s teaching philosophy for turtle graphics and LOGO were tremendously influential; turtle.js explicitly follows Papert's pedagogical model, because it's still the best model we have for teaching coding and understanding why coding matters. It also follows Papert's model because, for important humanistic reasons, turtle.js *historicizes* coding, what it means, how we learn it, and why we might want to do it outside of computer science departments. turtle.js is explicitly meant to do the humanistic work of historicizing coding practices, emphasizing conceptual and critical understanding as an integral part of the process of coding and learning to code. Contrariwise, it is meant to give students enough of a practical working knowledge of JS and p5.js to practice what Nick Montfort calls "[exploratory programming](https://mitpress.mit.edu/exploratory)."
